@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29806.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DPdiff", "PnPvsBOMfrm\DPdiff.csproj", "{4B42A476-3DD3-4907-86D1-73F30984A311}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EPPlus", "EPPlus-master\EPPlus\EPPlus.csproj", "{BE4A6343-F411-44A3-8D6F-F40747ED7BA5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		DevTest|Any CPU = DevTest|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4B42A476-3DD3-4907-86D1-73F30984A311}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B42A476-3DD3-4907-86D1-73F30984A311}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B42A476-3DD3-4907-86D1-73F30984A311}.DevTest|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B42A476-3DD3-4907-86D1-73F30984A311}.DevTest|Any CPU.Build.0 = Debug|Any CPU
+		{4B42A476-3DD3-4907-86D1-73F30984A311}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B42A476-3DD3-4907-86D1-73F30984A311}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE4A6343-F411-44A3-8D6F-F40747ED7BA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE4A6343-F411-44A3-8D6F-F40747ED7BA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE4A6343-F411-44A3-8D6F-F40747ED7BA5}.DevTest|Any CPU.ActiveCfg = DevTest|Any CPU
+		{BE4A6343-F411-44A3-8D6F-F40747ED7BA5}.DevTest|Any CPU.Build.0 = DevTest|Any CPU
+		{BE4A6343-F411-44A3-8D6F-F40747ED7BA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE4A6343-F411-44A3-8D6F-F40747ED7BA5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E8670BC7-0513-4883-A77C-F3A8C5B1F280}
+	EndGlobalSection
+EndGlobal
